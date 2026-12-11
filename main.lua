@@ -12,6 +12,6 @@ function loop(frame)
     ui.camera(0,0)
     ui.cls(Palette.hex(0x45283c))
     
-    ui.print("Olá Nati! <3 ", 32, 32, Palette.hex(0xFFFFFF))
+    ui.print("Cyberkawaii", 32, 32, Palette.hex(0xFFFFFF))
 
 end 
